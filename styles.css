@@ -386,3 +386,7 @@ dialog::backdrop { background: rgba(10, 12, 10, .55); backdrop-filter: blur(3px)
 
 #dialog-body ul.results li strong { color: var(--text); font-weight: 600; }
 #dialog-body ul.results li + li { margin-top: 8px; }
+
+/* Grouped skills in About */
+.skill-groups { display: grid; gap: 16px; }
+.skill-group h4 { margin: 0 0 8px; font: 600 .78rem var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }

@@ -16,10 +16,13 @@
 // links:      any number of { label, url }
 // ─────────────────────────────────────────────────────────────
 
-const SKILLS = [
-  "[Language]", "[Framework]", "[Database]", "Git",
-  "Library Systems", "UX Research", "[Skill]", "[Skill]",
-];
+// Skills shown in About, grouped the same way as on the resume.
+const SKILLS = {
+  "Programming": ["Python", "SQL", "Java", "JavaScript", "React", "HTML", "CSS"],
+  "Research and design": ["Ethnographic observation", "Cognitive walkthroughs", "Heuristic evaluation", "User research", "Figma"],
+  "Data and AI": ["PySpark", "Hadoop", "Matplotlib", "Excel", "Generative AI tools", "RAG"],
+  "Cloud and DevOps": ["OCI", "AWS", "Airflow", "Docker", "Jenkins", "Ansible", "Git"],
+};
 
 const PROJECTS = [
   {
@@ -57,7 +60,7 @@ const PROJECTS = [
     title: "NoteShelf: A Lending Library for Class Notes",
     type: "Independent",
     term: "2026 · In progress",
-    course: "[Solo / team of N] · [Your role]",
+    course: "Solo project",
     summary:
       "A prototype borrowing system that lets friends lend each other their class notes for a short period, using the same checkout, due-date and return model as a library.",
     problem:

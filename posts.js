@@ -25,10 +25,10 @@
 const POSTS = [
   {
     id: "testing-on-students-ethics",
-    status: "draft",
+    status: "published",
     title: "Is testing on students ethical?",
     dek: "Every learning app is quietly running experiments on its users. The real question is whether students are treated as participants or as data.",
-    date: "[Month YYYY]",
+    date: "September 2026",
     tags: ["Research Ethics", "EdTech", "Learning Engineering"],
     body: [
       "Every time a learning app changes the wording of a hint, the order of a lesson or the color of a “Submit” button, someone is usually comparing the old version with the new one. Half the students see one design, half see the other, and the version that performs better wins. In the technology industry this is called A/B testing. In a classroom, it means students are taking part in experiments, often without knowing it.",
@@ -114,10 +114,10 @@ const POSTS = [
   },
   {
     id: "borrowed-not-owned",
-    status: "draft",
+    status: "published",
     title: "Borrowed, Not Owned: Does Time-Limited Access Change How Students Study?",
     dek: "Building a note-lending system made me wonder whether a due date is a limitation or a feature.",
-    date: "[Month YYYY]",
+    date: "June 2026",
     tags: ["Libraries", "Note-taking", "Learning Science"],
     body: [
       "When I started building NoteShelf, a system for lending class notes to friends for a short time, the loan period was a practical choice: notes go back to their owner. Then I began to wonder whether a due date might also change how people study. This essay explores whether limited access to material could actually help learning, and where it might hurt.",
@@ -146,7 +146,7 @@ const POSTS = [
   },
   {
     id: "edtech-every-level",
-    status: "draft",
+    status: "published",
     title: "From Kindergarten to Retirement: Why \"Ed-Tech for All Levels\" Is Harder Than It Sounds",
     dek: "A six-year-old, a college student and a retiree learning a new skill need very different things from technology. Most products pretend otherwise.",
     date: "November 2026",

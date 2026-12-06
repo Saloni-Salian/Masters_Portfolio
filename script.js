@@ -151,7 +151,9 @@ dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(
 dialog.addEventListener("close", () => history.replaceState(null, "", "#projects"));
 
 // ── About ──────────────────────────────────────────────
-$("#skills").innerHTML = SKILLS.map((s) => `<li>${esc(s)}</li>`).join("");
+$("#skills").outerHTML = `<div id="skills" class="skill-groups">${Object.entries(SKILLS)
+  .map(([group, items]) => `<div class="skill-group"><h4>${esc(group)}</h4>${chips(items)}</div>`)
+  .join("")}</div>`;
 
 renderStats();
 renderFilters();
