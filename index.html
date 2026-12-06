@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saloni Salian Portfolio</title>
+  <meta name="description" content="Projects and research interests of Saloni Salian, applying to M.S. programs in Learning Engineering and Computer Science.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#top" class="brand">Saloni Salian</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <nav id="nav-links" class="nav-links">
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#writing">Writing</a>
+        <a href="#about">About</a>
+        <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">◐</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container">
+      <p class="eyebrow">Applying to M.S. programs · Fall [2027]</p>
+      <h1>Building technology that helps people <em>learn, at every level.</em></h1>
+      <p class="lede">
+        I'm a <strong>AI and Analytics Professional</strong> at <strong>Network International</strong>,
+        applying to <strong>M.S. Learning Engineering</strong> programs. I'm interested in how emerging technology can support education, from the classroom to corporate environments.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View projects</a>
+        <a href="#writing" class="btn btn-ghost">View writing</a>
+      </div>
+      <dl class="stats" id="stats"></dl>
+    </section>
+
+    <!-- Research interests -->
+    <section id="research" class="section container">
+      <div class="section-head">
+        <h2>Research interests</h2>
+      </div>
+      <div class="interests">
+        <article class="interest">
+          <span class="interest-num">01</span>
+          <h3>Emerging technology for learning at every level</h3>
+          <p>
+            How tools like <strong> AI / AR / VR </strong> can support
+            learners from early schooling through university and lifelong learning, and how we
+            measure whether they actually help.
+          </p>
+        </article>
+        <article class="interest">
+          <span class="interest-num">02</span>
+          <h3>Library systems and access to knowledge</h3>
+          <p>
+            Libraries are among the oldest learning technologies. I'm interested in how their
+            ideas, like circulation, cataloguing and shared access, can be redesigned for how
+            students learn and share today.
+          </p>
+        </article>
+        <article class="interest">
+          <span class="interest-num">03</span>
+          <h3> Some Questions I want to explore</h3>
+          <ul>
+            <li>How to evaluate learning outcomes are met when introducing new technologies into the curriculum.</li>
+            <li>How to introduce feedback loops to improve student engagement.</li>
+            <li>How to improve knowledge retention and participation in higher education and corporate through gamefication.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section container">
+      <div class="spotlight" id="spotlight"></div>
+      <div class="section-head">
+        <h2>Projects</h2>
+        <div class="filters" id="filters" role="tablist" aria-label="Filter projects"></div>
+      </div>
+      <div class="grid" id="project-grid"></div>
+    </section>
+
+    <!-- Writing -->
+    <section id="writing" class="section container">
+      <div class="section-head">
+        <div>
+          <h2>Writing</h2>
+          <p class="section-sub">Essays on education, technology and libraries: what I'm reading, questioning and arguing for.</p>
+        </div>
+        <div class="filters" id="post-filters" role="tablist" aria-label="Filter essays"></div>
+      </div>
+      <div class="posts" id="post-list"></div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section container about">
+      <div>
+        <h2>About</h2>
+        <p>
+          I'm a <strong>AI and Analytics Professional</strong> at <strong>Network International</strong>, where I
+          <strong>turn data into actionable insights</strong>. Before that I studied
+          <strong>Computer Science</strong> at <strong>Queen Mary, University of London</strong>, where I researched
+          and built a Google Chrome extension to inform people about their Personal Identifiable Information dissemination, built a queue system and was a teaching assistant.
+        </p>
+        <p>
+          <strong>[One or two sentences on how your work has shaped your interest in education,
+          e.g. training colleagues, building tools people learn from, or seeing how adults pick up
+          new skills on the job.]</strong>
+        </p>
+        <p>
+          I'm returning to graduate school to study how emerging technology can make learning more
+          effective and accessible, with a particular focus on library systems.
+          <strong>[Mention any labs, faculty, or programs that draw you.]</strong>
+        </p>
+      </div>
+      <div>
+        <h3>Experience</h3>
+        <ul class="timeline">
+          <li>
+            <span class="when">2026 – Present</span>
+            <span class="what"><strong>AI and Analytics Professional</strong><br>Network International · Dubai</span>
+          </li>
+<li>
+            <span class="when">2024 – 2026</span>
+            <span class="what"><strong>Presales Engineer</strong><br>Oracle · Dubai</span>
+          </li>
+          <li>
+            <span class="when">2022 - 2024</span>
+            <span class="what"><strong>Teaching Assistant for Procedural Programming, Fundamentals of Web Technology, Probability and Matrices, Operating Systems etc.</strong><br>Queen Mary, University of London</span>
+          </li>
+        </ul>
+        <h3>Education</h3>
+        <ul class="timeline">
+          <li>
+            <span class="when">2021 – 2024</span>
+            <span class="what"><strong>B.Sc Hons, Computer Science</strong><br>Queen Mary, University of London · First Class Degree</span>
+          </li>
+        </ul>
+        <h3>Skills</h3>
+        <ul class="chips" id="skills"></ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Saloni Salian</span>
+    </div>
+  </footer>
+
+  <!-- Project detail dialog -->
+  <dialog id="project-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" aria-label="Close">×</button>
+    <div id="dialog-body"></div>
+  </dialog>
+
+  <script src="projects.js"></script>
+  <script src="graphics.js"></script>
+  <script src="posts.js"></script>
+  <script src="common.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
