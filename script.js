@@ -24,7 +24,6 @@ const awardBadge = (p) => (p.award ? `<span class="award">★ ${esc(p.award)}</s
 function renderStats() {
   const stats = [
     ["Projects", PROJECTS.length],
-    ["Essays", POSTS.length],
   ];
   $("#stats").innerHTML = stats.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("");
 }
