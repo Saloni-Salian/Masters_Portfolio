@@ -110,7 +110,7 @@ const PROJECTS = [
       "This project went through the whole learning-engineering cycle: observe learners, design from evidence, deploy in a real course, and evaluate. Seeing how a small change to a support system affected students' access to help is a big part of why I want to study learning engineering.",
     tags: ["UX Research", "Ethnography", "Thematic Analysis", "EdTech"],
     links: [
-      { label: "Case study (PDF)", url: "assets/User Experience Coursework 1.pdf" },
+      { label: "GitHub", url: "https://github.com/Saloni-Salian/User-Experience-Project" },
     ],
   },
   {
