@@ -130,7 +130,7 @@ function openProject(id) {
     <h3>Problem</h3><p>${esc(p.problem)}</p>
     <h3>Approach</h3><p>${esc(p.approach)}</p>
     ${p.results ? `<h3>Results</h3><ul class="results">${p.results.map(resultItem).join("")}</ul>` : ""}
-    ${p.contributions ? `<h3>Contributions</h3><ul class="results">${p.contributions.map(resultItem).join("")}</ul>` : ""}
+    ${p.contributions ? `<h3>Individual contribution</h3><ul class="results">${p.contributions.map(resultItem).join("")}</ul>` : ""}
     <h3>What I learned</h3>${p.learned.split(/\n\s*\n/).map((para) => `<p>${esc(para)}</p>`).join("")}
     ${p.connection ? `<h3>Connection to my research interests</h3><p>${esc(p.connection)}</p>` : ""}
     <h3>Tools</h3>${chips(p.tags)}

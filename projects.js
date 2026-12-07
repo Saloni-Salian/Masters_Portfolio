@@ -7,8 +7,9 @@
 // featured:   true on ONE project to show it in the spotlight above the grid
 // learned:    what you learned; a blank line ("\n\n") starts a new paragraph
 // connection: (optional) how the project ties to your research interests
-// results:    list of outcomes. Use `contributions:` instead for group work;
-//             the heading in the details matches whichever you use.
+// results:    list of outcomes
+// contributions: (optional) your part in group work, with or instead of results;
+//             shown under the heading "Individual contribution"
 // award:      (optional) shown as a badge on the card and in the details
 // graphic:    cover illustration from graphics.js: "privacy" | "library" | "queue" | "guide" | "assistant"
 // cover:      path to an image in assets/ (optional, used instead of a graphic)
@@ -103,6 +104,12 @@ const PROJECTS = [
       "Recommended design changes: fill in the student's location automatically, show each student their position in the queue, make the queue impossible to miss, give demonstrators one marking interface across modules, and support semi-private help and marking.",
       "Won the Student Enhanced Engagement and Development (SEED) Award at Queen Mary, University of London, which recognises students who work with educators to co-create and improve the learning environment.",
       "Used in Operating Systems by 200 students and 20 TAs over the semester.",
+    ],
+    contributions: [
+      "Study idea: I proposed the topic, having seen the problems with the lab queues first-hand as a demonstrator.",
+      "Access: I used my position as a demonstrator to get permission for our team to observe the lab sessions.",
+      "Interviews: I conducted and wrote up the interviews for two of the three modules (Modules A and C).",
+      "Report: I wrote the sections on unclear instructions and the distribution of students, and edited the entire document.",
     ],
     learned:
       "The queue software was rarely the real problem. Students' trouble came from everything around it: whether they knew the queue existed, whether they could describe where they were, and whether they felt comfortable asking for help. Several students would rather ask a lecturer, or quietly watch how a neighbour did it, than \"bother\" a demonstrator with something small. Designing a support system means designing for those social realities, not just the order of the line.",
