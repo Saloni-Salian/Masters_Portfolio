@@ -51,6 +51,7 @@ const PROJECTS = [
       "This project used AI to educate rather than to automate: its purpose was to help people understand their own behaviour online. That idea, AI as a tool for learning that people can see and trust, runs through my later work on responsible AI in higher education and my interest in learning engineering.",
     tags: ["AI", "NLP", "NER", "DistilBERT", "Hugging Face", "FastAPI", "Chrome Extension", "Bootstrap", "Privacy", "UX"],
     links: [
+      { label: "GitHub", url: "https://github.com/Saloni-Salian/Third_Year_project" },
       { label: "Dissertation (PDF)", url: "assets/[file].pdf" },
     ],
   },
@@ -79,7 +80,7 @@ const PROJECTS = [
     tags: ["Library Systems", "EdTech", "JavaScript", "Node.js", "Express", "SQLite"],
     links: [
       { label: "Live demo", url: "https://[demo-url]" },
-      { label: "GitHub", url: "https://github.com/[your-handle]/[repo]" },
+      { label: "GitHub", url: "https://github.com/Saloni-Salian/noteshelf" },
     ],
   },
   {
