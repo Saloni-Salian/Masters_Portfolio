@@ -79,6 +79,8 @@ h3 { font-size: 1.15rem; margin-top: 1.5em; }
 .hero h1 em { color: var(--accent); font-style: italic; font-weight: 400; }
 .lede { font-size: 1.15rem; color: var(--muted); max-width: 60ch; margin: 24px 0 32px; }
 .lede strong { color: var(--text); font-weight: 500; }
+.lede:has(+ .hero-story) { margin-bottom: 20px; }
+.hero-story { margin: 0 0 32px; padding-left: 18px; border-left: 3px solid var(--accent); color: var(--text); }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
 .btn {
