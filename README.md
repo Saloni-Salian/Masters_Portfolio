@@ -15,8 +15,7 @@ Projects, research and writing on how emerging technology can support learning a
   turned into a queue system used in a course. SEED Award winner.
 - **IEEE P3722**: contributing author and editor on a guide for responsible
   AI in higher education.
-- **Writing**: essays on research ethics, gamification, note-taking and
-  lifelong learning.
+- **Writing**: an essay on designing AI-enhanced gamification for learning.
 
 ## How it's built
 
