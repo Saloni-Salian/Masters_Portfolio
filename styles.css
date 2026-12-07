@@ -390,3 +390,8 @@ dialog::backdrop { background: rgba(10, 12, 10, .55); backdrop-filter: blur(3px)
 /* Grouped skills in About */
 .skill-groups { display: grid; gap: 16px; }
 .skill-group h4 { margin: 0 0 8px; font: 600 .78rem var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+
+/* Close up the space around About */
+.post-row:last-child { border-bottom: 0; }
+#writing { padding-bottom: 24px; }
+.about p:last-child { margin-bottom: 0; }
