@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Saloni Salian Portfolio</title>
-  <meta name="description" content="Projects and research interests of Saloni Salian, applying to M.S. programs in Learning Engineering and Computer Science.">
+  <meta name="description" content="Projects and research of Saloni Salian, an aspiring learning engineer applying to M.S. Learning Engineering programs.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -21,6 +21,7 @@
       <nav id="nav-links" class="nav-links">
         <a href="#research">Research</a>
         <a href="#projects">Projects</a>
+        <a href="#writing">Writing</a>
         <a href="#about">About</a>
         <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">◐</button>
       </nav>
@@ -31,16 +32,17 @@
     <!-- Hero -->
     <section class="hero container">
       <p class="eyebrow">Applying to M.S. programs · Fall 2027</p>
-      <h1>Building technology that helps people <em>learn, at every level.</em></h1>
+      <h1>Designing AI that helps people <em>understand, not just get answers.</em></h1>
       <p class="lede">
         I am an aspiring <strong>Learning Engineer</strong>,
-        applying to <strong>M.S. Learning Engineering</strong> programs. I'm interested in how emerging technology can support education, from the classroom to corporate environments.
+        applying to <strong>M.S. Learning Engineering</strong> programs. I'm interested in how AI can support learning at university and in the workplace.
       </p>
       <p class="hero-story">
-        As a course demonstrator, I saw students produce working code with AI without understanding it, and at Network International I saw colleagues skip a manual I wrote in favour of quick answers. Both showed me that people don't always learn the way we expect them to, and I want to learn how to design for the way they actually do.
+        As a course demonstrator, I saw students produce working code with AI without understanding it, and at Network International I saw colleagues skip a manual I wrote in favor of quick answers. Both showed me that people don't always learn the way we expect them to, and I want to learn how to design for the way they actually do.
       </p>
       <div class="hero-actions">
         <a href="#projects" class="btn btn-primary">View projects</a>
+        <a href="#writing" class="btn btn-ghost">View writing</a>
       </div>
     </section>
 
@@ -49,30 +51,33 @@
       <div class="section-head">
         <h2>Research interests</h2>
       </div>
-      <div class="interests">
-        <article class="interest">
-          <span class="interest-num">01</span>
-          <h3>Emerging technology for learning at every level</h3>
-          <p>
-            How tools like <strong> AI / AR / VR </strong> can support learners from early schooling through university and lifelong learning, and how we measure whether they actually help.
-          </p>
-        </article>
-        <article class="interest">
-          <span class="interest-num">02</span>
-          <h3>Feedback and understanding in the age of AI</h3>
-          <p>
-            AI can give people an answer without helping them understand it. I'm interested in how feedback systems can <strong>show what a learner has and hasn't understood</strong>, and prompt them to think before giving them the answer, in classrooms and at work.
-          </p>
-        </article>
-        <article class="interest">
-          <span class="interest-num">03</span>
-          <h3>Some questions I want to explore</h3>
+      <div class="research">
+        <div>
+          <p class="eyebrow">The question I want to study</p>
+          <p class="research-question">AI can answer most questions instantly. How do we design curriculum and ed-tech tools to support developing human only skills? </p>
+        </div>
+        <dl class="research-points">
+          <div>
+            <dt>Why it matters</dt>
+            <dd>Universities and workplaces are changing quickly, and students, educators and employers are all pushing to adopt AI. Yet many AI-supported learning tools still focus on memorizing facts, which AI already does better than people. This leaves a gap between the skills people most need to develop, like judgment, reasoning and explaining their thinking, and what today's tools actually help with.</dd>
+          </div>
+          <div>
+            <dt>How I'd study it</dt>
+            <dd>One study that I want to research compares two groups using an AI agent. In the first, the AI agent produces answers for the participants. In the second, participants create their own drafts first and then get feedback only. One week after using the AI tool, I would compare the long-term retention of knowledge and mastery in each group.</dd>
+          </div>
+          <div>
+            <dt>Where it comes from</dt>
+            <dd>It comes from watching how students seek help in <a href="#lab-queue" data-id="lab-queue">Fixing the Wait</a>, contributing guidance on AI and assessment to <a href="#ai-in-education-research" data-id="ai-in-education-research">IEEE P3722</a>, and building <a href="#ai-agent-for-user-manual" data-id="ai-agent-for-user-manual">an AI assistant at work</a>.</dd>
+          </div>
+        </dl>
+        <div class="research-related">
+          <h3>Related interests</h3>
           <ul>
-            <li>How to evaluate whether learning outcomes are met when introducing new technologies into the curriculum.</li>
-            <li>How to introduce feedback loops to improve student engagement.</li>
-            <li>How to improve knowledge retention and participation in higher education and corporate settings through gamification.</li>
+            <li><span aria-hidden="true">↻</span>How to introduce feedback loops to improve student engagement.</li>
+            <li><span aria-hidden="true">★</span>How to improve knowledge retention and participation in higher education and corporate settings through gamification.</li>
+            <li><span aria-hidden="true">✓</span>How to evaluate whether learning outcomes are met when introducing new technologies into the curriculum.</li>
           </ul>
-        </article>
+        </div>
       </div>
     </section>
 
@@ -84,6 +89,18 @@
         <div class="filters" id="filters" role="tablist" aria-label="Filter projects"></div>
       </div>
       <div class="grid" id="project-grid"></div>
+    </section>
+
+    <!-- Writing -->
+    <section id="writing" class="section container">
+      <div class="section-head">
+        <div>
+          <h2>Writing</h2>
+          <p class="section-sub">Essays on education and technology: what I'm reading, questioning and arguing for.</p>
+        </div>
+        <div class="filters" id="post-filters" role="tablist" aria-label="Filter essays"></div>
+      </div>
+      <div class="posts" id="post-list"></div>
     </section>
 
     <!-- About -->
@@ -135,6 +152,8 @@
 
   <script src="projects.js"></script>
   <script src="graphics.js"></script>
+  <script src="posts.js"></script>
+  <script>if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) document.write('<script src="drafts.js"><\/script>');</script>
   <script src="common.js"></script>
   <script src="script.js"></script>
 </body>

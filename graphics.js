@@ -1,6 +1,6 @@
 // ─────────────────────────────────────────────────────────────
 // Cover illustrations for project cards. A project picks one with
-// `graphic: "<name>"` in projects.js. Colours come from the CSS
+// `graphic: "<name>"` in projects.js. Colors come from the CSS
 // classes .g-* in styles.css, so they follow light and dark mode.
 // ─────────────────────────────────────────────────────────────
 
