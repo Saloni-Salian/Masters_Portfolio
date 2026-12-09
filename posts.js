@@ -41,7 +41,7 @@ const POSTS = [
       "- Personalized Learning Path: AI can detect patterns and adjust the pace, difficulty and support given to students.",
       "- Personalized and Immediate Feedback Loops: AI is able to give personalized feedback to students based on their answers.",
       "- Personalized Challenges: Based on the challenges that students face, AI can adjust the scope and difficulty to ensure that students stick to their paths.",
-      "- AI-Augmented Chatbots: RAG-based chatbots can help students obtain relevant information without needing to scour for information through lengthy text.",
+      "- AI-Augmented Chatbots: RAG-based chatbots can help students obtain relevant information without needing to scour for information through lengthy text. However, as I discuss later, this convenience can come at a cost.",
       "So the million-dollar question is, how can we design such systems that incorporate both tools? Well, we can turn toward some leaders in the field to guide us.",
       "## DUOLINGO",
       "The green bird has long been a staple in pop culture, and for good reason. It is user-friendly, has game-based elements and has short learning paths. This makes it an easy and low-effort, high-reward method to study languages. It incorporates the following gamified elements:",

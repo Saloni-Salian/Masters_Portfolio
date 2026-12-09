@@ -24,7 +24,9 @@ const awardBadge = (p) => (p.award ? `<span class="award">★ ${esc(p.award)}</s
 let activeFilter = "All";
 
 function renderFilters() {
-  const types = ["All", ...new Set(PROJECTS.map((p) => p.type))];
+  // Filters only appear once some type has more than one project to filter.
+  const counts = PROJECTS.reduce((c, p) => ({ ...c, [p.type]: (c[p.type] || 0) + 1 }), {});
+  const types = Object.values(counts).some((n) => n > 1) ? ["All", ...Object.keys(counts)] : [];
   $("#filters").innerHTML = types
     .map((t) => `<button class="filter" role="tab" aria-selected="${t === activeFilter}" data-type="${esc(t)}">${esc(t)}</button>`)
     .join("");
