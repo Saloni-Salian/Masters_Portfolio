@@ -36,7 +36,7 @@ const PROJECTS = [
     course: "ECS661U · User Experience Design, then deployed in Operating Systems as a TA",
     award: "SEED Award",
     summary:
-      "As a demonstrator, I noticed that students kept skipping the online help queue in our labs. So I proposed an ethnographic study to find out why, and then used what we found to build a new queue system for a module I TA'd. It won the Student Enhanced Engagement and Development (SEED) Award at Queen Mary, University of London.",
+      "As a demonstrator, I noticed that students kept skipping the online help queue in our labs. Through an ethnographic study of our labs, I found out why, and then used what I observed to build a new queue system for a module I TA'd. It won the Student Enhanced Engagement and Development (SEED) Award at Queen Mary, University of London.",
     problem:
       "Our lab sessions used online queues for help and marking, but many students bypassed them. Some had missed the one email that announced the queue. Others didn't know how to use it. As one student told us, \"I don't know how to use it, so I don't really use it.\" Students who couldn't see their place in line would flag down whichever demonstrator walked past. Even when students did join, they often entered the wrong room or floor. In one session, it took 8 minutes just to find the right student.",
     approach:
