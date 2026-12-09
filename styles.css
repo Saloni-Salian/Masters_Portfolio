@@ -213,7 +213,8 @@ dialog::backdrop { background: rgba(10, 12, 10, .55); backdrop-filter: blur(3px)
 .spotlight { margin-bottom: 64px; }
 
 /* Writing list */
-.section-sub { color: var(--muted); margin: 8px 0 0; max-width: 56ch; }
+.section-sub { color: var(--muted); margin: 8px 0 0; }
+.section-head > div:first-child:has(.section-sub) { flex: 1 1 100%; }
 .posts { border-top: 1px solid var(--border); }
 .post-row {
   display: grid; grid-template-columns: 180px 1fr 32px; gap: 24px; align-items: start;
