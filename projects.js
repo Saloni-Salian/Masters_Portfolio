@@ -59,7 +59,7 @@ const PROJECTS = [
     learned:
       "The biggest surprise was that the queue software was rarely the real problem. The trouble came from everything around it. Did students know the queue existed? Could they describe where they were sitting? Did they feel comfortable asking for help at all? Several students told us they would rather ask a lecturer, or quietly watch what their neighbor was doing, than \"bother\" a demonstrator with something small. This taught me that designing a support system means designing for how people feel about asking for help.",
     connection:
-      "This project took me through most of the learning engineering process. I observed learners, designed from what we found, and then saw 200 students and 20 TAs use the system in a real course. The step I am still missing is measuring its impact, and that is a big part of why I want to study Learning Engineering.",
+      "This project took me through the learning engineering process. I observed learners, designed from what I found, improved the system based on feedback, and then saw 200 students and 20 TAs use it in a real course. Next, I want to learn how to measure the impact of what I design, so I can show why it works.",
     tags: ["UX Research", "Ethnography", "Thematic Analysis", "EdTech"],
     links: [
       { label: "GitHub", url: "https://github.com/Saloni-Salian/User-Experience-Project" },
