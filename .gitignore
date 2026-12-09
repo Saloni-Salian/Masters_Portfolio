@@ -2,3 +2,7 @@
 BLOG-IDEAS.md
 serve.py
 .claude/
+# Essays: kept locally while being edited, not published
+posts.js
+post.js
+post.html

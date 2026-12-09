@@ -64,41 +64,6 @@ $("#filters").addEventListener("click", (e) => {
   renderGrid();
 });
 
-// ── Writing ────────────────────────────────────────────
-let activeTopic = "All";
-
-function renderPosts() {
-  const topics = ["All", ...new Set(POSTS.flatMap((p) => p.tags))];
-  $("#post-filters").innerHTML = topics
-    .map((t) => `<button class="filter" role="tab" aria-selected="${t === activeTopic}" data-topic="${esc(t)}">${esc(t)}</button>`)
-    .join("");
-  const list = activeTopic === "All" ? POSTS : POSTS.filter((p) => p.tags.includes(activeTopic));
-  $("#post-list").innerHTML = list
-    .map(
-      (p) => `
-      <a class="post-row" href="post.html?id=${encodeURIComponent(p.id)}">
-        <div class="post-meta">
-          ${p.date ? `<span>${esc(p.date)}</span>` : ""}<span>${readingTime(p)}</span>
-          ${p.status === "draft" ? `<span class="badge">Draft</span>` : ""}
-        </div>
-        <div>
-          <h3>${esc(p.title)}</h3>
-          <p>${esc(p.dek || excerpt(p))}</p>
-          ${chips(p.tags)}
-        </div>
-        <span class="post-arrow" aria-hidden="true">→</span>
-      </a>`
-    )
-    .join("");
-}
-
-$("#post-filters").addEventListener("click", (e) => {
-  const btn = e.target.closest(".filter");
-  if (!btn) return;
-  activeTopic = btn.dataset.topic;
-  renderPosts();
-});
-
 // ── Featured project spotlight ─────────────────────────
 function renderSpotlight() {
   const f = PROJECTS.find((p) => p.featured);
@@ -158,7 +123,6 @@ renderStats();
 renderFilters();
 renderGrid();
 renderSpotlight();
-renderPosts();
 
 // Deep link: /#project-2 opens that project directly
 const hashId = location.hash.slice(1);

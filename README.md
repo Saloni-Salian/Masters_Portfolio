@@ -4,7 +4,7 @@
 A static portfolio site — plain HTML, CSS and JavaScript, no build step.
 **Live site: https://saloni-salian.github.io/Masters_Portfolio/**
 
-Projects, research and writing on how emerging technology can support learning at every level, from classrooms and libraries to the workplace.
+Projects and research on how emerging technology can support learning at every level, from classrooms and libraries to the workplace.
 
 ## Highlights
 
@@ -15,13 +15,12 @@ Projects, research and writing on how emerging technology can support learning a
   turned into a queue system used in a course. SEED Award winner.
 - **IEEE P3722**: contributing author and editor on a guide for responsible
   AI in higher education.
-- **Writing**: an essay on designing AI-enhanced gamification for learning.
 
 ## How it's built
 
 - Plain HTML, CSS and JavaScript, with no framework or build step
-- Content lives in data files (`projects.js`, `posts.js`); pages are
-  generated from them
+- Project content lives in a data file (`projects.js`); the page is
+  generated from it
 - Custom SVG illustrations, light and dark mode, responsive layout
 
 ## Project structure
@@ -29,9 +28,8 @@ Projects, research and writing on how emerging technology can support learning a
 | File | Contents |
 |---|---|
 | `projects.js` | Projects, skills |
-| `posts.js` | Essays |
 | `graphics.js` | Project illustrations |
-| `index.html`, `post.html` | Home page and essay page |
+| `index.html` | Home page |
 | `styles.css` | All styling |
 
 
