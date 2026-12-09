@@ -32,7 +32,7 @@ const PROJECTS = [
     featured: true,
     title: "Fixing the Wait: A Queue System for Learning Labs",
     type: "Course Project",
-    term: "Semester 2, Year 3",
+    term: "2024",
     course: "ECS661U · User Experience Design, then deployed in Operating Systems as a TA",
     award: "SEED Award",
     summary:
@@ -68,7 +68,7 @@ const PROJECTS = [
     graphic: "privacy",
     title: "Privacy Reminder",
     type: "Dissertation",
-    term: "Year 3",
+    term: "2023-2024",
     course: "Final-year dissertation · EECS QMUL · Supervisor: Dr. Julia Ive",
     summary:
       "An AI tool that identifies and visualises how much personal information a person is about to share online, helping them understand what they reveal before they post it.",
@@ -89,13 +89,13 @@ const PROJECTS = [
     tags: ["AI", "NLP", "NER", "DistilBERT", "Hugging Face", "FastAPI", "Chrome Extension", "Bootstrap", "Privacy", "UX"],
     links: [
       { label: "GitHub", url: "https://github.com/Saloni-Salian/Third_Year_project" },
-      { label: "Dissertation (PDF)", url: "assets/[file].pdf" },
+      { label: "Dissertation (PDF)", url: "https://github.com/Saloni-Salian/Third_Year_project/blob/main/Final%20Report.pdf" },
     ],
   },
   {
     id: "ai-in-education-research",
     graphic: "guide",
-    title: "WIP - IEEE P3722: Guide for Responsible Artificial Intelligence (AI) in Higher Learning",
+    title: "IEEE P3722: Guide for Responsible Artificial Intelligence (AI) in Higher Learning",
     type: "Research",
     term: "2025-Present",
     course: "IEEE P3722 · Voting Member",

@@ -20,14 +20,6 @@ const resultItem = (r) => {
 
 const awardBadge = (p) => (p.award ? `<span class="award">★ ${esc(p.award)}</span>` : "");
 
-// ── Stats ──────────────────────────────────────────────
-function renderStats() {
-  const stats = [
-    ["Projects", PROJECTS.length],
-  ];
-  $("#stats").innerHTML = stats.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("");
-}
-
 // ── Filters + grid ─────────────────────────────────────
 let activeFilter = "All";
 
@@ -119,7 +111,6 @@ $("#skills").outerHTML = `<div id="skills" class="skill-groups">${Object.entries
   .map(([group, items]) => `<div class="skill-group"><h4>${esc(group)}</h4>${chips(items)}</div>`)
   .join("")}</div>`;
 
-renderStats();
 renderFilters();
 renderGrid();
 renderSpotlight();
