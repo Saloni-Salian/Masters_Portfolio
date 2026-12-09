@@ -18,6 +18,9 @@ const resultItem = (r) => {
   return m ? `<li><strong>${esc(m[1])}:</strong> ${esc(m[2])}</li>` : `<li>${esc(r)}</li>`;
 };
 
+// Text with blank lines ("\n\n") becomes separate paragraphs.
+const paras = (text) => text.split(/\n\s*\n/).map((para) => `<p>${esc(para)}</p>`).join("");
+
 const awardBadge = (p) => (p.award ? `<span class="award">★ ${esc(p.award)}</span>` : "");
 
 // ── Filters + grid ─────────────────────────────────────
@@ -122,10 +125,10 @@ function openProject(id) {
     <h2 id="dialog-title">${esc(p.title)}</h2>
     ${cover(p)}
     <h3>Problem</h3><p>${esc(p.problem)}</p>
-    <h3>Approach</h3><p>${esc(p.approach)}</p>
+    <h3>Approach</h3>${paras(p.approach)}
     ${p.results ? `<h3>Results</h3><ul class="results">${p.results.map(resultItem).join("")}</ul>` : ""}
     ${p.contributions ? `<h3>Individual contribution</h3><ul class="results">${p.contributions.map(resultItem).join("")}</ul>` : ""}
-    <h3>What I learned</h3>${p.learned.split(/\n\s*\n/).map((para) => `<p>${esc(para)}</p>`).join("")}
+    <h3>What I learned</h3>${paras(p.learned)}
     ${p.connection ? `<h3>Connection to my research interests</h3><p>${esc(p.connection)}</p>` : ""}
     <h3>Tools</h3>${chips(p.tags)}
     <div class="dialog-links">
